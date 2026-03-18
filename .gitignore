@@ -1,0 +1,8 @@
+/target/
+.metadata/
+bin/
+tmp/
+*.log
+.classpath
+.project
+.settings/
