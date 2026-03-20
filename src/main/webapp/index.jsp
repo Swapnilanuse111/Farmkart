@@ -42,91 +42,113 @@
 <body>
     <%@ include file="include/nav.jsp" %>
 
-    <!-- Search Bar -->
-   <!-- Simple Search Bar (No Category Dropdown) -->
-<div class="container mt-3">
-    <form action="index.jsp" method="get" class="form-inline justify-content-center">
-        <div class="form-group mx-2">
-            <input type="text" class="form-control" name="q" placeholder="What are you looking for?" 
-                   value="<%= request.getParameter("q") != null ? request.getParameter("q") : "" %>">
-        </div>
-        <button type="submit" class="btn btn-primary mx-2">Search</button>
-    </form>
-</div>
+
            
         </form>
     </div>
 
-    <!-- Categories Section (Bilingual) -->
-    <div class="container mt-4">
-        <h3 class="text-center mb-3">Categories / वर्ग</h3>
-        <div class="row">
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Vegetable Seeds" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Vegetable Seeds</h5>
-                        <p class="text-muted">भाजीपाला बियाणे</p>
+<!-- Categories Section with Icons and Hover Effects -->
+<div class="container mt-5">
+    <h3 class="text-center mb-4 section-title">Categories</h3>
+    <div class="row g-4">
+        <!-- Category Card 1 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Vegetable Seeds" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-seedling"></i>
                     </div>
-                </a>
-            </div>
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Fruit Seeds" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Fruit Seeds</h5>
-                        <p class="text-muted">फळबागा बियाणे</p>
+                    <h5>Vegetable Seeds</h5>
+                    <p class="text-muted">भाजीपाला बियाणे</p>
+                </div>
+            </a>
+        </div>
+        <!-- Category Card 2 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Fruit Seeds" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-apple-alt"></i>
                     </div>
-                </a>
-            </div>
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Flower Seeds" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Flower Seeds</h5>
-                        <p class="text-muted">फुलझाडे बियाणे</p>
+                    <h5>Fruit Seeds</h5>
+                    <p class="text-muted">फळबागा बियाणे</p>
+                </div>
+            </a>
+        </div>
+        <!-- Category Card 3 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Flower Seeds" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-flower"></i>
                     </div>
-                </a>
-            </div>
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Exotic & Herbs" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Exotic & Herbs</h5>
-                        <p class="text-muted">विदेशी आणि औषधी वनस्पती</p>
+                    <h5>Flower Seeds</h5>
+                    <p class="text-muted">फुलझाडे बियाणे</p>
+                </div>
+            </a>
+        </div>
+        <!-- Category Card 4 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Exotic & Herbs" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-leaf"></i>
                     </div>
-                </a>
-            </div>
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Home Garden Seeds" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Home Garden Seeds</h5>
-                        <p class="text-muted">घरगुती बागायती बियाणे</p>
+                    <h5>Exotic & Herbs</h5>
+                    <p class="text-muted">विदेशी आणि औषधी वनस्पती</p>
+                </div>
+            </a>
+        </div>
+        <!-- Category Card 5 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Home Garden Seeds" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-home"></i>
                     </div>
-                </a>
-            </div>
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Forest Seeds" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Forest Seeds</h5>
-                        <p class="text-muted">वन बियाणे</p>
+                    <h5>Home Garden Seeds</h5>
+                    <p class="text-muted">घरगृही बागायती बियाणे</p>
+                </div>
+            </a>
+        </div>
+        <!-- Category Card 6 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Forest Seeds" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-tree"></i>
                     </div>
-                </a>
-            </div>
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Pesticides/Fertilizers" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Pesticides/Fertilizers</h5>
-                        <p class="text-muted">कीटकनाशके / खते</p>
+                    <h5>Forest Seeds</h5>
+                    <p class="text-muted">वन बियाणे</p>
+                </div>
+            </a>
+        </div>
+        <!-- Category Card 7 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Pesticides/Fertilizers" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-flask"></i>
                     </div>
-                </a>
-            </div>
-            <div class="col-md-3 col-sm-6 mb-3">
-                <a href="agri-products.jsp?cat=Accessories" class="text-decoration-none">
-                    <div class="card text-center p-3">
-                        <h5>Accessories</h5>
-                        <p class="text-muted">अॅक्सेसरीज</p>
+                    <h5>Pesticides/Fertilizers</h5>
+                    <p class="text-muted">कीटकनाशके / खते</p>
+                </div>
+            </a>
+        </div>
+        <!-- Category Card 8 -->
+        <div class="col-md-3 col-sm-6">
+            <a href="agri-products.jsp?cat=Accessories" class="text-decoration-none">
+                <div class="category-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-tools"></i>
                     </div>
-                </a>
-            </div>
+                    <h5>Accessories</h5>
+                    <p class="text-muted">अंक्सेसरीज</p>
+                </div>
+            </a>
         </div>
     </div>
+</div>
 
     <!-- Product Listing -->
     <div class="container">
@@ -157,7 +179,7 @@
                                         </button>
                                     <% } %>
 
-                                   <a href="AddToCartServlet?id=<%= p.getId() %>&type=regular" class="btn btn-dark">Add Cart</a>
+                                    <a href="AddToCartServlet?id=<%= p.getId() %>&type=regular" class="btn btn-dark">Add Cart</a>
                                     <a href="OrderNowServlet?quantity=1&id=<%=p.getId()%>" class="btn btn-success">Buy</a>
                                 </div>
                             </div>
@@ -191,10 +213,6 @@
             <% } %>
         </div>
     </div>
-
-
-
-
     <%@include file="include/footer.jsp" %>
 </body>
 </html>s
