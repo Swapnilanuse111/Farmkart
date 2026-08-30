@@ -64,7 +64,7 @@ a custom-designed, responsive Bootstrap frontend.
 
 | Home | Cart | Sell a Product |
 |---|---|---|
-| ![Home](docs/screenshots/home.png) | ![Cart](docs/screenshots/cart.png) | ![Sell](docs/screenshots/sell.png) |
+| ![Home]("C:\Users\Swapnil Anuse\OneDrive\Pictures\Screenshots\Screenshot 2026-08-30 141944.png") | ![Cart](docs/screenshots/cart.png) | ![Sell](docs/screenshots/sell.png) |
 
 </div>
 
