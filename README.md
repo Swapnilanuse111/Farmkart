@@ -79,7 +79,8 @@ a custom-designed, responsive Bootstrap frontend.
 ### 💵 Sell &amp; Checkout
 | Add a Product | Payment Options |
 |---|---|
-| ![Add Product](agreeproduct.png) | ![Payment Options](PaymentOption.png) |
+| ![Add Product](agreeproduct.png) | 
+![Payment Options](PaymentOption.png) |
 
 ### 🤖 AI Assistant
 <img src="AI%20Assistant.png" width="700" alt="AI Assistant feature"/>
