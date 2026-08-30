@@ -58,17 +58,32 @@ a custom-designed, responsive Bootstrap frontend.
 ## 📸 Screenshots
 
 <div align="center">
-<i>Add screenshots of your homepage, cart, and sell page here — e.g.</i>
 
-<br><br>
+### 🏠 Home Page
+| | |
+|---|---|
+| ![Home](home1.png) | ![Home](home2.png) |
 
-| Home | Cart | Sell a Product |
-|---|---|---|
-| ![Home]("C:\Users\Swapnil Anuse\OneDrive\Pictures\Screenshots\Screenshot 2026-08-30 141944.png") | ![Cart](docs/screenshots/cart.png) | ![Sell](docs/screenshots/sell.png) |
+### 🔐 Login
+<img src="login.png" width="500" alt="Login page"/>
+
+### 👤 Profile
+<img src="profile.png" width="700" alt="Profile page"/>
+
+### 🛒 Orders
+| Current Orders | Order History |
+|---|---|
+| ![Orders](orders.png) | ![Old Orders](oldoders.png) |
+
+### 💵 Sell &amp; Checkout
+| Add a Product | Payment Options |
+|---|---|
+| ![Add Product](agreeproduct.png) | ![Payment Options](PaymentOption.png) |
+
+### 🤖 AI Assistant
+<img src="AI%20Assistant.png" width="700" alt="AI Assistant feature"/>
 
 </div>
-
-> 💡 Tip: create a `docs/screenshots/` folder in your repo, drop your PNGs there, and these three links will render automatically on GitHub.
 
 ## 🚀 Getting Started
 
