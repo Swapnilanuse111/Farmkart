@@ -62,7 +62,8 @@ a custom-designed, responsive Bootstrap frontend.
 ### 🏠 Home Page
 | | |
 |---|---|
-| ![Home](home1.png) | ![Home](home2.png) |
+| ![Home](home1.png) |
+|![Home](home2.png) |
 
 ### 🔐 Login
 <img src="login.png" width="500" alt="Login page"/>
